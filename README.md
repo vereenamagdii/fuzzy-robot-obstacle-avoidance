@@ -2,7 +2,7 @@
 
 Course: AI312 Computational Intelligence
 
-A mobile robot has to slow down as it gets closer to an obstacle. Task 1 defined a Mamdani fuzzy controller that maps the distance to an obstacle (cm) to a safe robot speed (cm/s). This repository holds the code for the two tasks built on top of it.
+A mobile robot has to slow down as it gets closer to an obstacle. Task 1 defined a Mamdani fuzzy controller that maps the distance to an obstacle (cm) to a safe robot speed (cm/s). This repository holds the code for the two tasks built on top of it, and the submitted report of each of the three tasks in the `reports/` folder.
 
 **Task 2, optimization.** The seven breakpoints of the distance membership functions are the design parameters. They were optimized with a Genetic Algorithm (GA), Particle Swarm Optimization (PSO) and Ant Colony Optimization (ACO), all three against the same cost function and within the same bounds, and their convergence was compared. The cost of the Task 1 design is 130.28, and all three methods bring it down to about 30.
 
@@ -78,6 +78,7 @@ The cost function is the weighted mean squared error against a target safe-speed
 | `task3_mlp_system_identification.py` | The same Task 3 code as a plain Python script |
 | `task2_*.png`, `task3_*.png` | Figures produced by the two scripts |
 | `requirements.txt` | numpy, matplotlib, scikit-learn |
+| `reports/` | The three task reports as submitted (PDF) |
 
 ## Running the code
 
