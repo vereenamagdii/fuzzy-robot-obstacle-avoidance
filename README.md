@@ -41,11 +41,11 @@ Best parameter vector per method:
 
 The cost function is the weighted mean squared error against a target safe-speed profile, where going faster than the target is penalized three times more than going slower.
 
-![Convergence of GA, PSO and ACO](results/task2_convergence.png)
+![Convergence of GA, PSO and ACO](task2_convergence.png)
 
-![Speed vs distance before and after optimization](results/task2_speed_curves.png)
+![Speed vs distance before and after optimization](task2_speed_curves.png)
 
-![Distance membership functions before and after optimization](results/task2_membership_functions.png)
+![Distance membership functions before and after optimization](task2_membership_functions.png)
 
 ### Task 3: MLP learning the controller
 
@@ -59,11 +59,13 @@ The cost function is the weighted mean squared error against a target safe-speed
 | Baseline RMSE (always predicting the mean) | 13.3595 cm/s |
 | Training stopped after | 404 iterations |
 
-![Learned mapping vs true controller mapping](results/task3_learned_vs_true.png)
+![Dataset: distance to speed from the fuzzy controller](task3_dataset.png)
 
-![Training loss per iteration](results/task3_training_loss.png)
+![Learned mapping vs true controller mapping](task3_learned_vs_true.png)
 
-![Prediction error vs distance on the test set](results/task3_residuals.png)
+![Training loss per iteration](task3_training_loss.png)
+
+![Prediction error vs distance on the test set](task3_residuals.png)
 
 ## Files
 
@@ -74,7 +76,7 @@ The cost function is the weighted mean squared error against a target safe-speed
 | `task2_optimization.py` | The same Task 2 code as a plain Python script |
 | `task3_mlp_system_identification.ipynb` | Task 3 notebook: MLP trained on the controller's input/output samples |
 | `task3_mlp_system_identification.py` | The same Task 3 code as a plain Python script |
-| `results/` | Figures produced by the two scripts |
+| `task2_*.png`, `task3_*.png` | Figures produced by the two scripts |
 | `requirements.txt` | numpy, matplotlib, scikit-learn |
 
 ## Running the code
